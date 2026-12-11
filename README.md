@@ -1,2 +1,25 @@
-# TrustVault
-A secure document-sharing platform with user authentication, role-based access control, private file storage, time-limited sharing links, access revocation, and activity tracking.
+# TrustVault – Secure Document Sharing System
+
+TrustVault is a secure document-sharing platform designed to protect confidential files and prevent unauthorized access.
+
+Live Demo
+
+https://unfinished-thought-vault.lovable.app
+
+Features
+
+- User Authentication
+- Role-Based Access Control
+- Secure Document Storage
+- Controlled Sharing Permissions
+- Time-Limited Sharing Links
+- Access Revocation
+- Activity Tracking
+
+Technology
+
+React, TypeScript, Lovable Cloud.
+
+Purpose
+
+To provide secure, controlled and reliable document sharing.
